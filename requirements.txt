@@ -1,0 +1,8 @@
+flask
+pandas
+numpy
+yfinance
+python-telegram-bot==13.7
+apscheduler
+gunicorn
+python-dotenv
